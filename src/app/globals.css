@@ -24,6 +24,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+main{padding-top:72px}
+
+/* Utility */
+.container{max-width:1100px;margin:0 auto;padding:16px}
+
 * {
   box-sizing: border-box;
   padding: 0;

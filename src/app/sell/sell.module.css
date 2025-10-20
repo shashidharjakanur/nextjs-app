@@ -1,0 +1,7 @@
+ .container{max-width:900px;margin:16px auto;padding:16px}
+.form{display:flex;flex-direction:column;gap:10px}
+.form label{display:flex;flex-direction:column;font-size:14px}
+.form input,.form textarea{padding:8px;border-radius:6px;border:1px solid #cbd5e1}
+.actions{display:flex;justify-content:flex-end}
+.message{color:green;white-space:pre-wrap}
+@media(max-width:640px){.container{padding:12px;margin-top:8px}}
